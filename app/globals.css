@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-white text-gray-900;
+  }
+}
+
+@layer utilities {
+  .glass-effect {
+    @apply bg-black/40 backdrop-blur-md;
+  }
+
+  /* Hide scrollbar across all browsers */
+  .scrollbar-hide {
+    -ms-overflow-style: none;  /* IE & Edge Legacy */
+  }
+  .scrollbar-hide {
+    scrollbar-width: none;     /* Firefox */
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;             /* Chrome, Safari, Opera, Edge Chromium */
+  }
+}
